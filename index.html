@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="The official personal website of Mbye Gomez, also known as QP_MBYE.">
+  <meta name="theme-color" content="#f7f8fa">
+  <title>QP_MBYE | Mbye Gomez</title>
+  <style>
+    :root{--ink:#172033;--muted:#667085;--line:#e7eaf0;--paper:#fff;--soft:#f5f7fa;--accent:#315efb;--accent2:#7c3aed;--max:1120px}
+    *{box-sizing:border-box} html{scroll-behavior:smooth} body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.65 Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+    a{color:inherit;text-decoration:none} .wrap{width:min(var(--max),calc(100% - 44px));margin:auto}
+    header{height:76px;display:flex;align-items:center;border-bottom:1px solid var(--line);background:rgba(255,255,255,.9);position:sticky;top:0;z-index:5;backdrop-filter:blur(14px)}
+    .nav{display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{font-weight:850;letter-spacing:.09em;font-size:1.05rem}.brand span{color:var(--accent)}
+    nav{display:flex;gap:26px;color:#596275;font-size:.92rem}nav a:hover,.text-link:hover{color:var(--accent)}
+    .hero{padding:105px 0 90px;background:radial-gradient(ellipse at 80% 15%,#e9edff 0,transparent 34%),linear-gradient(180deg,#fbfcff,#fff)}
+    .eyebrow{display:inline-flex;align-items:center;gap:9px;padding:7px 12px;border:1px solid #e4e8f5;border-radius:999px;background:#fff;color:#53617c;font-size:.82rem;font-weight:650}
+    .dot{width:8px;height:8px;border-radius:50%;background:#26b77a;box-shadow:0 0 0 4px #e3f8ef}
+    h1{font-size:clamp(3rem,8vw,6.3rem);line-height:.99;letter-spacing:-.075em;margin:28px 0 20px;font-weight:820}
+    h1 .gradient{background:linear-gradient(100deg,var(--accent),var(--accent2));-webkit-background-clip:text;background-clip:text;color:transparent}
+    .intro{max-width:650px;color:var(--muted);font-size:clamp(1.05rem,2vw,1.25rem)}
+    .actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:32px}.btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 19px;border-radius:12px;font-weight:700;border:1px solid var(--line);transition:.2s}
+    .btn.primary{background:var(--accent);border-color:var(--accent);color:white;box-shadow:0 8px 22px #315efb2b}.btn:hover{transform:translateY(-2px)}
+    section{padding:82px 0;border-top:1px solid var(--line)}.kicker{color:var(--accent);font-weight:800;text-transform:uppercase;letter-spacing:.14em;font-size:.75rem}
+    h2{font-size:clamp(2rem,4vw,3.2rem);letter-spacing:-.055em;line-height:1.1;margin:12px 0 18px}
+    .section-lead{max-width:690px;color:var(--muted);font-size:1.05rem}
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:32px}
+    .card{padding:25px;border:1px solid var(--line);border-radius:18px;background:#fff;box-shadow:0 8px 30px #17203308}
+    .icon{width:42px;height:42px;display:grid;place-items:center;border-radius:13px;background:#eef1ff;color:var(--accent);font-size:1.2rem;font-weight:800}
+    .card h3{margin:17px 0 7px;font-size:1.12rem}.card p{margin:0;color:var(--muted);font-size:.95rem}
+    .about{display:grid;grid-template-columns:1fr 1.1fr;gap:55px;align-items:center}
+    .profile-art{min-height:330px;border-radius:26px;background:linear-gradient(140deg,#e9edff,#f6f1ff 55%,#e9f7f6);display:grid;place-items:center;position:relative;overflow:hidden}
+    .profile-art:before,.profile-art:after{content:"";position:absolute;border:1px solid #fff9;border-radius:50%;width:280px;height:280px}
+    .profile-art:after{width:390px;height:390px}.monogram{position:relative;z-index:1;font-size:clamp(4rem,10vw,7rem);font-weight:900;letter-spacing:-.1em;color:#263c8d}
+    .contact{background:var(--soft);border-radius:24px;padding:clamp(26px,5vw,55px);display:flex;justify-content:space-between;align-items:center;gap:28px}
+    footer{padding:28px 0;color:var(--muted);font-size:.88rem}.foot{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+    @media(max-width:760px){nav{gap:13px;font-size:.82rem}.hero{padding:75px 0 65px}.grid{grid-template-columns:1fr}.about{grid-template-columns:1fr;gap:28px}.profile-art{min-height:240px}.contact{align-items:flex-start;flex-direction:column}section{padding:62px 0}}
+    @media(max-width:480px){.wrap{width:min(100% - 30px,var(--max))}.nav{gap:10px}nav{gap:10px}nav a:nth-child(3){display:none}.brand{font-size:.95rem}}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap nav">
+      <a class="brand" href="#home">QP<span>_</span>MBYE</a>
+      <nav aria-label="Main navigation">
+        <a href="#about">About</a><a href="#interests">Interests</a><a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="home">
+    <div class="hero">
+      <div class="wrap">
+        <span class="eyebrow"><span class="dot"></span> Personal website</span>
+        <h1>Hi, I'm <span class="gradient">Mbye Gomez.</span></h1>
+        <p class="intro">Welcome to my corner of the internet. I'm building my digital home to share my journey, interests, ideas and the projects I work on.</p>
+        <div class="actions">
+          <a class="btn primary" href="#about">Get to know me <span aria-hidden="true">&nbsp;→</span></a>
+          <a class="btn" href="#contact">Find me online</a>
+        </div>
+      </div>
+    </div>
+
+    <section id="about">
+      <div class="wrap about">
+        <div class="profile-art" role="img" aria-label="QP_MBYE initials artwork"><div class="monogram">QM.</div></div>
+        <div>
+          <div class="kicker">A little introduction</div>
+          <h2>About me</h2>
+          <p class="section-lead">I'm Mbye Gomez, also known online as QP_MBYE. This website is where I'll share more about who I am, what I'm learning, what interests me and what I'm working towards.</p>
+          <p class="section-lead">This is the beginning of the journey. I'll keep adding new stories, projects and updates as they happen.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="interests">
+      <div class="wrap">
+        <div class="kicker">What you'll find here</div>
+        <h2>Interests &amp; projects</h2>
+        <p class="section-lead">A few areas this website can grow into. These sections are a starting point and can be personalized as you add your own details.</p>
+        <div class="grid">
+          <article class="card"><div class="icon">01</div><h3>My journey</h3><p>Personal milestones, experiences and lessons along the way.</p></article>
+          <article class="card"><div class="icon">02</div><h3>What I'm exploring</h3><p>Interests, skills and subjects I'm curious to learn more about.</p></article>
+          <article class="card"><div class="icon">03</div><h3>My projects</h3><p>Work, ideas and meaningful projects I'll share as they develop.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="wrap">
+        <div class="contact">
+          <div><div class="kicker">Stay connected</div><h2>Let's connect.</h2><p class="section-lead">Want to get in touch or follow what I'm doing? Add your public social links here.</p></div>
+          <a class="btn primary" href="https://www.instagram.com/qp_mbye/" target="_blank" rel="noopener">Instagram&nbsp; ↗</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer><div class="wrap foot"><span>© <span id="year"></span> QP_MBYE · Mbye Gomez</span><span>Made with purpose.</span></div></footer>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
